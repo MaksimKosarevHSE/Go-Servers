@@ -8,3 +8,7 @@ import (
 func (s *Service) GetUser(id uuid.UUID) (domainuser.User, error) {
 	return s.userRepository.GetUser(id)
 }
+
+func (s *Service) ListUsers() ([]domainuser.User, error) {
+	return s.userRepository.ListUsers()
+}

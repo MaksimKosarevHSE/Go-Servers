@@ -28,7 +28,7 @@ func run(logger *slog.Logger) error {
 	appCtx, stopSignals := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stopSignals()
 
-	cont, err := container.NewContainer() // need close
+	cont, err := container.NewContainer(logger) // need close
 	if err != nil {
 		return err
 	}

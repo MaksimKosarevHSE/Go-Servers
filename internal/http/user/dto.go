@@ -6,6 +6,6 @@ type userResponse struct {
 	ProfileVersion int64  `json:"profile_version"`
 }
 
-type userUpdateRequest struct {
+type userNameRequest struct {
 	Name string `json:"name"`
 }

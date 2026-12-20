@@ -8,5 +8,7 @@ import (
 
 type UserService interface {
 	GetUser(id uuid.UUID) (domainuser.User, error)
+	ListUsers() ([]domainuser.User, error)
+	CreateUser(name string) (domainuser.User, error)
 	UpdateUser(input serviceuser.UpdateInput) (domainuser.User, error)
 }
